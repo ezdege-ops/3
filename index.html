@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="la">
+<head>
+  <meta charset="UTF-8">
+  <title>Document</title>
+  <style>
+    body {
+      background-color: black;
+      color: white;
+      font-family: "Times New Roman", serif;
+      padding: 50px;
+      user-select: none; /* Evita seleccionar texto */
+    }
+    .hidden {
+      display: none;
+    }
+  </style>
+  <script>
+    // Bloquear click derecho y copiar
+    document.addEventListener("contextmenu", e => e.preventDefault());
+    document.addEventListener("copy", e => e.preventDefault());
+
+    // Mostrar símbolos después de tiempo
+    window.onload = function() {
+      setTimeout(() => {
+        document.getElementById("phi306").textContent = "Ф"; // primero solo Ф
+      }, 5000); // 5 segundos
+
+      setTimeout(() => {
+        document.getElementById("phi306").textContent = "Ф 306"; // luego Ф 306
+      }, 8000); // 8 segundos
+    };
+  </script>
+</head>
+<body>
+  <p>
+    Hoc nondum est finis. Ultra id quod putes de his communitatibus intellegere,
+    itinera difficilia ac revelationes occultae te exspectant. Attendere debes mores,
+    parva indicia et rationes quae innoxia videri possunt, nam malitia latet in iis quae
+    alii negligunt. Communitates quae unitatem simulant, dissensiones, invidiam et cupiditates
+    tegunt quae intus corrodunt. Solus is qui se formicam in hoc textu implicato agnoscit
+    incipere potest arcana videre quae alii sine quaestione accipiunt. Ne properes ad iudicium:
+    sapientia nascitur ex tempore, ex meditatione, ex profunda intellegentia quomodo corruptio
+    et obscuritas etiam in rebus innocentissimis sese insinuent. Quisque gradus ad aliquam
+    claritatem te ducit, sed adhuc multa desunt: probationes, quaestiones multae quae perceptionem
+    tuam de vita sociali temptabunt atque constantiam tuam contra venenum ac simultatem in his
+    coetibus residentem. Hic non est finis, sed via ante te extenditur, te invitans ad quaerendum,
+    discendum et transcendendum, intellegens veram fortitudinem in integritate consistere etiam
+    inter corruptionem quae in ipsa communitate habitat.
+  </p>
+
+  <p id="phi306"></p>
+</body>
+</html>
